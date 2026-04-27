@@ -199,4 +199,4 @@ Stay tuned!
 If you find this project helpful, please ⭐️star⭐️ my repo 
 https://github.com/Atul-SinghRajput/AI-Interview-Assistant to help other people discover it 🙏
 
-Maintained with ❤️ by [Atul Singh Rajput](https://github.com/Atul-SinghRajput) | Original project by Dmytro Voytko 🇺🇦
+Maintained with ❤️ by [Atul Singh Rajput](https://github.com/Atul-SinghRajput)
